@@ -49,8 +49,7 @@ knowledge-graph-rag/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Badribn0612/knowledge-graph-rag.git
-   cd knowledge-graph-rag
+   git clone https://github.com/BushraAlsulayyim/KnowledgeGraph-RAG-AI
    ```
 
 2. Install dependencies:
